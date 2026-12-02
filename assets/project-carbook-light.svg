@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="184" viewBox="0 0 432 184" fill="none">
+  <defs>
+    <linearGradient id="pbg-light" x1="0" y1="0" x2="432" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="431" height="183" rx="12" fill="url(#pbg-light)" stroke="#d0d7de"/>
+
+  <!-- Header Row -->
+  <text x="24" y="34" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#6e7781">01 / SELECTED WORK</text>
+
+  <!-- Status Pill -->
+  <rect x="310" y="20" width="76" height="21" rx="10.5" fill="#dafbe1" stroke="#82cfa0" stroke-width="1"/>
+  <circle cx="321" cy="30.5" r="3" fill="#1a7f37"/>
+  <text x="330" y="34" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#116329">DEPLOYED</text>
+
+  <!-- Top-right External Arrow -->
+  <text x="408" y="34" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#6e7781">&#8599;</text>
+
+  <!-- Title -->
+  <text x="24" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#1f2328">CarBook Platform</text>
+
+  <!-- Description -->
+  <text x="24" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">Full-stack car rental platform &amp; admin dashboard</text>
+  <text x="24" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">with Express REST API, JWT auth, uploads &amp; SMTP.</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="130" x2="408" y2="130" stroke="#e1e6ec" stroke-width="1"/>
+
+  <!-- Tech Pills -->
+  <rect x="24" y="142" width="64" height="23" rx="6" fill="#f3f6fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="56.0" y="157.5" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" fill="#57606a">Node.js</text>
+  <rect x="94" y="142" width="64" height="23" rx="6" fill="#f3f6fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="126.0" y="157.5" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" fill="#57606a">Express</text>
+  <rect x="164" y="142" width="38" height="23" rx="6" fill="#f3f6fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="183.0" y="157.5" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" fill="#57606a">JWT</text>
+  <rect x="208" y="142" width="44" height="23" rx="6" fill="#f3f6fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="230.0" y="157.5" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" fill="#57606a">NeDB</text>
+  <rect x="258" y="142" width="64" height="23" rx="6" fill="#f3f6fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="290.0" y="157.5" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" fill="#57606a">Railway</text>
+</svg>
